@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python make_excel.py)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
